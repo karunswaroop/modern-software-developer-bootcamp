@@ -15,7 +15,19 @@ npm install
 ## Register with Claude Code
 
 ```bash
-claude mcp add weather-server node /absolute/path/to/server.js
+claude mcp add weather-server node /Users/karunswaroop/Documents/Utilities/vizuara/ModernSoftwareDeveloper/mcp-weather-server/server.js
+```
+
+## Verify Registration
+
+```bash
+claude mcp list
+```
+
+Expected output:
+
+```
+weather-server: node /Users/karunswaroop/Documents/Utilities/vizuara/ModernSoftwareDeveloper/mcp-weather-server/server.js - ✓ Connected
 ```
 
 ## Tools
